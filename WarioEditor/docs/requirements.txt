@@ -1,5 +1,5 @@
 sphinx_markdown_tables
 Sphinx~=4.4.0
 recommonmark
-docutils==0.16
+docutils==0.23.1
 sphinx_rtd_theme==0.5.2
